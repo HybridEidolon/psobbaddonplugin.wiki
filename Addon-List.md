@@ -1,0 +1,3 @@
+- Soly's PSOBB Addons: https://github.com/Solybum/PSOBBMod-Addons (not updated for v0.3.0)
+- Chat Log: https://github.com/jtuu/psochatlogaddon/ (not updated for v0.3.0)
+- jake's drop checker: https://github.com/jakeprobst/psodropcheckaddon (not updated for v0.3.0)
